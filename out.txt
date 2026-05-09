@@ -1,0 +1,10 @@
+Fasta file analysis for dna.example.fasta.
+
+Number of records: 25
+
+Longest seq length: 4805 - belonging to identifiers: ['323']
+Shortest seq length: 512 - belonging to identifiers: ['521']
+
+Using input reading frame 3, longest ORF found: 1608 in seq: 294,starting at position141
+
+Most frequent repeats at length 12 is ['CGCGGTCGAGCG', 'GCGCTGCGCGGC', 'CGCTGCGCGGCG', 'GGCCGCGATCCG', 'CGATCGCGAGCG', 'CGACGGCACGCC', 'CGCGAGCGCCCG', 'CGATGCGATGAA', 'CACCGCCTGCGC', 'GCGCGATCGCGC', 'CGGCGTCGCGTG', 'TGCTCGTGCTCG', 'CCCAGTAGCGAT', 'CGCGCGCCGCGC', 'CGGCGAGCAGCG', 'CGAGCAGCGCCG', 'GATCGTCGACGA', 'ATCGTCGACGAC', 'CGGCGACGCCGA'], repeated 3 times
